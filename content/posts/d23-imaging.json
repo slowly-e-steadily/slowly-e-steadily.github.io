@@ -1,0 +1,51 @@
+{
+ "slug": "d23-imaging",
+ "day": 23,
+ "date": "2027-01-03",
+ "cat": "imaging",
+ "title": "arterial enhancement 동맥기 조영증강 뜻, 간암일까",
+ "intro": "arterial enhancement는 조영제를 넣은 직후 혹이 둘레보다 밝아졌다는 뜻이에요. washout은 시간이 지나자 그 혹이 둘레보다 어두워졌다는 말이에요. 간경화나 B형간염이 있는 사람에게 두 가지가 함께 보이면 간암을 강하게 의심하니 서둘러 간 전문의를 만나세요.",
+ "outline": [
+  "왜 밝았다가 어두워지나요?",
+  "실제 사진은 어떻게 생겼나요?",
+  "결과지의 다른 말은 무슨 뜻인가요?",
+  "LI-RADS 숫자는 무엇인가요?",
+  "다음에는 무엇을 하나요?",
+  "무슨 과에 가고, 비용은 어떤가요?",
+  "가상 환자 사례로 흐름 보기",
+  "헷갈렸던 점, 이렇게 외웠어요",
+  "자주 묻는 질문"
+ ],
+ "table": [
+  [
+   "결과지 표현",
+   "쉬운 뜻"
+  ],
+  [
+   "hypervascular nodule",
+   "피가 많이 가는 혹"
+  ],
+  [
+   "enhancing capsule",
+   "둘레에 밝은 테가 있음"
+  ],
+  [
+   "cirrhotic liver",
+   "간이 굳어 울퉁불퉁함"
+  ],
+  [
+   "portal vein thrombosis",
+   "간으로 가는 큰 정맥이 막힘"
+  ],
+  [
+   "hemangioma",
+   "혈관종. 흔한 양성 혹"
+  ],
+  [
+   "simple cyst",
+   "물혹"
+  ]
+ ],
+ "thumb": "img/d23-imaging.png",
+ "blog_url": ""
+}
