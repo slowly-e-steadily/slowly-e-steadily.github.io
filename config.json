@@ -51,7 +51,8 @@
   "25": "비뇨기",
   "26": "소화기",
   "27": "눈",
-  "28": "근골격"
+  "28": "근골격",
+  "29": "심장·혈관"
  },
  "medical_titles": {
   "1": "지역사회획득 폐렴 총정리: CURB-65·아목시실린/클라불란산·consolidation 판독",
@@ -81,7 +82,8 @@
   "25": "만성콩팥병 총정리: 포시가 성분과 케렌디아, increased cortical echogenicity, eGFR·소변 알부민, 투석혈관과 콩팥이식",
   "26": "급성 충수염(맹장염) 총정리: 항생제 치료와 비교, appendiceal wall thickening·appendicolith, 백혈구·CRP와 알바라도 점수, 충수절제술",
   "27": "황반변성·백내장 총정리: 아일리아·바비스모·루센티스, OCT의 drusen과 subretinal fluid, 안저검사와 안압, 백내장 수술과 인공수정체",
-  "28": "오십견·회전근개파열 총정리: 어깨 주사(트리암시놀론), 어깨 MRI의 full-thickness tear와 retraction, 근전도검사, 관절경 수술"
+  "28": "오십견·회전근개파열 총정리: 어깨 주사(트리암시놀론), 어깨 MRI의 full-thickness tear와 retraction, 근전도검사, 관절경 수술",
+  "29": "하지정맥류 총정리: 센시아(센텔라)와 디오스민 비교, 정맥 초음파의 venous reflux, 발목상완지수(ABI), 레이저·고주파·베나실·발거술"
  },
  "url_slugs": {
   "1": "pneumonia",
@@ -111,7 +113,8 @@
   "25": "ckd",
   "26": "appendicitis",
   "27": "macular-cataract",
-  "28": "shoulder-pain"
+  "28": "shoulder-pain",
+  "29": "varicose-veins"
  },
  "drug_groups": {
   "항응고제": "심장·혈관",
@@ -181,7 +184,8 @@
   "눈 주사약(항VEGF)": "기타",
   "녹내장 안약": "기타",
   "자궁수축억제제": "여성",
-  "자궁수축제": "여성"
+  "자궁수축제": "여성",
+  "정맥순환 개선제": "심장·혈관"
  },
  "drug_group_order": [
   "심장·혈관",
