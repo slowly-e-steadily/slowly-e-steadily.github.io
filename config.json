@@ -47,7 +47,8 @@
   "22": "소화기",
   "23": "소화기",
   "24": "근골격",
-  "25": "비뇨기"
+  "25": "비뇨기",
+  "26": "소화기"
  },
  "medical_titles": {
   "1": "지역사회획득 폐렴 총정리: CURB-65·아목시실린/클라불란산·consolidation 판독",
@@ -74,7 +75,8 @@
   "22": "위암 총정리: 위축성위염과 장상피화생, 위벽 비후 판독, 헬리코박터 제균약, 내시경 조직검사 결과, ESD와 위절제술, 덤핑증후군 간호",
   "23": "간경변·간암 총정리: B형간염약, 동맥기 조영증강과 washout, AFP·PIVKA-II, 색전술과 간이식, 복수·정맥류·간성뇌증 간호",
   "24": "통풍 총정리: 콜히친과 요산저하제, punched-out erosion·double contour sign, 요산·관절액 검사, 관절천자와 결절 절제",
-  "25": "만성콩팥병 총정리: 포시가 성분과 케렌디아, increased cortical echogenicity, eGFR·소변 알부민, 투석혈관과 콩팥이식"
+  "25": "만성콩팥병 총정리: 포시가 성분과 케렌디아, increased cortical echogenicity, eGFR·소변 알부민, 투석혈관과 콩팥이식",
+  "26": "급성 충수염(맹장염) 총정리: 항생제 치료와 비교, appendiceal wall thickening·appendicolith, 백혈구·CRP와 알바라도 점수, 충수절제술"
  },
  "url_slugs": {
   "1": "pneumonia",
@@ -101,7 +103,8 @@
   "22": "gastric-cancer",
   "23": "liver-cirrhosis-cancer",
   "24": "gout",
-  "25": "ckd"
+  "25": "ckd",
+  "26": "appendicitis"
  },
  "drug_groups": {
   "항응고제": "심장·혈관",
@@ -166,7 +169,8 @@
   "야뇨증약": "비뇨기",
   "통풍 발작 치료제": "대사·내분비",
   "콩팥 보호약": "비뇨기",
-  "천식약": "기타"
+  "천식약": "기타",
+  "철분제": "기타"
  },
  "drug_group_order": [
   "심장·혈관",
