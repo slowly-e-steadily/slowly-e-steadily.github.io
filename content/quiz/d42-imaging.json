@@ -1,0 +1,50 @@
+[
+ {
+  "q": "한 달째 기침하는 환자의 흉부 CT 판독문에 'Cavitary consolidation in RUL apical segment with tree-in-bud opacities in RLL superior segment'라고 적혀 있어요. 해석과 대처로 알맞은 것은?",
+  "o": [
+   "오른쪽 위엽에 빈 굴을 가진 경화와 아래엽 위쪽에 퍼지는 염증이 있어 활동성 결핵을 의심하고 격리와 가래 검사를 한다",
+   "흉터와 석회만 있어 예전 흔적이다",
+   "고른 좁쌀 점이 온 폐에 퍼진 소견이다",
+   "정상 소견이다"
+  ],
+  "a": 0,
+  "e": "cavity는 굳은 곳 속의 빈 굴로 균이 많아 전염력이 커요. tree-in-bud는 작은 기관지에 염증이 퍼지는 중이에요. 결핵은 상엽의 위·뒤, 하엽의 위쪽에 잘 생겨요.",
+  "w": [
+   "",
+   "fibrosis·calcification이 아니에요.",
+   "miliary 소견이 아니에요.",
+   "이상 소견이에요."
+  ],
+  "g": [
+   {
+    "t": "tree-in-bud",
+    "d": "작은 기관지 염증이 꽃눈 달린 나뭇가지처럼 보이는 CT 소견",
+    "after": false
+   }
+  ]
+ },
+ {
+  "q": "결핵 치료를 오래전에 마친 75세 남성의 X선 판독문에 'Fibrotic and calcified lesions in both upper lobes, stable compared with prior'라고 적혀 있어요. 알맞은 해석은?",
+  "o": [
+   "양쪽 위엽에 흉터와 석회가 있고 예전과 같아 대개 옛 흔적이며, 활동성은 증상·가래와 함께 판단한다",
+   "새로 생긴 활동성 결핵이다",
+   "빈 굴이 커졌다",
+   "stable은 나빠졌다는 뜻이다"
+  ],
+  "a": 0,
+  "e": "fibrosis와 calcification은 대개 예전 흔적이에요. stable은 예전과 같다는 뜻이에요. 활동성은 사진 하나로 정하지 않고 가래와 옛 사진을 함께 봐요.",
+  "w": [
+   "",
+   "예전과 같아요.",
+   "cavity 소견이 없어요.",
+   "stable은 변화 없음이에요."
+  ],
+  "g": [
+   {
+    "t": "stable",
+    "d": "예전 영상과 비교해 변화가 없음",
+    "after": true
+   }
+  ]
+ }
+]
