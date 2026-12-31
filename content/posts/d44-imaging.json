@@ -1,0 +1,48 @@
+{
+ "slug": "d44-imaging",
+ "day": 44,
+ "date": "2027-01-24",
+ "cat": "imaging",
+ "title": "pneumothorax 뜻, 기흉 흉부 X선 판독문 읽는 방법",
+ "intro": "pneumothorax는 폐 바깥에 공기가 찼다는 뜻으로 우리말로는 기흉이에요. X선에서는 쪼그라든 폐의 가는 흰 줄과 그 바깥의 까만 빈터로 알아봐요. 판독문에 tension이나 mediastinal shift가 함께 있으면 응급 신호예요.",
+ "outline": [
+  "사진에서는 어떻게 보이나요?",
+  "판독문에는 어떻게 적히나요?",
+  "함께 나오는 말은요?",
+  "크다, 작다는 어떻게 정하나요?",
+  "무기폐와는 어떻게 다른가요?",
+  "이 말이 있으면 바로 움직이세요",
+  "무슨 과에 가고, 비용은 어떤가요?",
+  "가상 환자 사례로 흐름 보기",
+  "헷갈렸던 점, 이렇게 외웠어요",
+  "자주 묻는 질문"
+ ],
+ "table": [
+  [
+   "용어",
+   "뜻"
+  ],
+  [
+   "visceral pleural line",
+   "쪼그라든 폐의 가장자리 줄"
+  ],
+  [
+   "absent lung markings",
+   "폐 무늬가 없음"
+  ],
+  [
+   "collapsed lung",
+   "쪼그라든 폐"
+  ],
+  [
+   "mediastinal shift",
+   "심장과 기관이 밀림"
+  ],
+  [
+   "hydropneumothorax",
+   "공기와 물이 함께"
+  ]
+ ],
+ "thumb": "img/d44-imaging.png",
+ "blog_url": ""
+}
