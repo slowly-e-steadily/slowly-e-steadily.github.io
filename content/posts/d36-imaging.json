@@ -1,0 +1,51 @@
+{
+ "slug": "d36-imaging",
+ "day": 36,
+ "date": "2027-01-16",
+ "cat": "imaging",
+ "title": "swallow tail sign 뜻, 뇌 MRI 제비꼬리 징후와 파킨슨병",
+ "intro": "swallow tail sign은 뇌 MRI에서 흑질이 제비 꼬리처럼 갈라져 보이는 모습이고, 보이는 것이 정상이에요. 판독문에 loss나 absence가 붙으면 꼬리가 사라졌다는 뜻이라 파킨슨병을 의심해요. 다만 이 사진 하나로 확진하지 않고 진찰과 함께 봐요.",
+ "outline": [
+  "왜 제비 꼬리처럼 보이나요?",
+  "판독문에는 어떻게 적히나요?",
+  "함께 나오는 말도 알려 주세요",
+  "얼마나 정확한가요?",
+  "애매하다고 나오면 어떻게 하나요?",
+  "무슨 과에 가고, 비용은 어떤가요?",
+  "가상 환자 사례로 흐름 보기",
+  "헷갈렸던 점, 이렇게 외웠어요",
+  "자주 묻는 질문"
+ ],
+ "table": [
+  [
+   "용어",
+   "뜻"
+  ],
+  [
+   "preserved, present",
+   "잘 보임, 정상"
+  ],
+  [
+   "loss, absence",
+   "사라짐"
+  ],
+  [
+   "equivocal",
+   "애매함"
+  ],
+  [
+   "unilateral",
+   "한쪽"
+  ],
+  [
+   "nigrosome-1",
+   "꼬리 사이의 밝은 방"
+  ],
+  [
+   "nigrostriatal degeneration",
+   "도파민 신경 길의 퇴행"
+  ]
+ ],
+ "thumb": "img/d36-imaging.png",
+ "blog_url": ""
+}
