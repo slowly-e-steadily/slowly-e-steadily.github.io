@@ -127,6 +127,13 @@ table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0;background
 .note{font-size:13.5px;color:var(--sub);border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
 .ad{margin:24px 0;min-height:0}
 footer{border-top:1px solid var(--line);margin-top:50px;padding:28px 0 40px;font-size:13.5px;color:var(--sub)}footer a{margin-right:14px}
+.side,.rdbtn{display:none}.side h2,.sheet h2{font-size:15px;margin:0 0 8px}.side ol,.sheet ol{list-style:none;margin:0;padding:0}
+.side a,.sheet a{display:block;text-decoration:none;color:var(--sub);font-size:14px;line-height:1.5;padding:6px 10px;border-left:3px solid var(--line)}.side a:hover{color:var(--ink);background:#f3f1ec}.side a:focus-visible,.sheet a:focus-visible,.rdbtn:focus-visible{outline:3px solid var(--acc);outline-offset:-2px}
+.side a.on,.sheet a.on{color:var(--acc);border-left-color:var(--acc);font-weight:700}.side a small,.sheet a small{display:block;font-size:12px;color:var(--sub);font-weight:400}
+.side h2{font-size:12.5px;color:#6f7774;font-weight:600;padding-left:10px}.side a{font-size:13px;color:#6f7774;padding:4px 10px;border-left-color:transparent}.side a small{display:none}.side a.on{border-left-color:var(--acc);font-weight:600}
+@media(min-width:1200px){main.read{display:grid;grid-template-columns:minmax(0,250px) minmax(0,700px) minmax(0,250px);justify-content:center;gap:32px;max-width:none}.side{display:block}.side>div{position:sticky;top:76px;max-height:min(640px,calc(100vh - 96px));overflow-y:auto;overscroll-behavior:contain;padding:36px 4px 8px 0;scrollbar-width:none}.side>div::-webkit-scrollbar{display:none}main.read .toc,main.read nav.dbox{display:none}}
+@media(max-width:1199px){.rdbtn.show{display:block;position:fixed;right:14px;bottom:72px;z-index:6;font:inherit;font-size:15px;font-weight:700;border:0;border-radius:999px;background:var(--acc);color:#fff;padding:10px 18px;min-height:44px;box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}}
+.sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:75vh;border-radius:18px 18px 0 0;background:var(--card);color:var(--ink)}.sheet::backdrop{background:rgba(0,0,0,.4)}.sheet[open]{display:flex;flex-direction:column}.sheet .sb{overflow-y:auto;padding:4px 20px 24px}.sheet .sh{display:flex;gap:8px;padding:14px 16px 10px;border-bottom:1px solid var(--line)}.sheet .sh button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:0;background:none;border-radius:999px;color:var(--sub);cursor:pointer}.sheet .sh button.on{background:var(--ink);color:#fff;font-weight:700}.sheet .sh .sx{margin-left:auto}.sheet .sb a{padding:10px 12px;font-size:15.5px}.sheet .sb h2{display:none}.sheet .sb>div{padding-top:10px}
 .logo,.top nav a{white-space:nowrap}.rd{font-size:14px;color:var(--sub);margin:4px 0 0}.toc ol{columns:1}.toc a{text-decoration:none;color:var(--acc)}.qjump{margin:14px 0 0}.qjump .cta{margin-top:0;font-size:15px;padding:10px 18px}html{scroll-behavior:smooth;scroll-padding-top:72px}
 @media(max-width:600px){body{font-size:16px}.top .w{gap:10px}.logo{font-size:16px}.top nav{gap:12px;font-size:14px}.pn{grid-template-columns:1fr}
 .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card div{padding:9px 10px 12px}.card b{font-size:14px;line-height:1.4}.tag{font-size:11px;padding:1px 7px}.qn{font-size:12px}
@@ -215,13 +222,31 @@ function draw(){var o=WN.get(),all=Object.keys(o).map(function(k){return o[k]}).
  F.querySelector('button').addEventListener('click',draw);
  W.querySelectorAll('.chips .chip').forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.c;draw()})});}
 draw();})();
+
+(function(){var M=document.querySelector('main.read');if(!M)return;var T=M.querySelector('.toc'),D=M.querySelector('nav.dbox'),A=M.querySelector('article');if(!T&&!D)return;
+function part(src,ti){var d=document.createElement('div');if(!src)return d;d.innerHTML='<h2>'+ti+'</h2><ol></ol>';src.querySelectorAll('a').forEach(function(a){var li=document.createElement('li'),c=a.cloneNode(true);c.className='';var m=/^(\\d+\\. [^:]{1,14}): /.exec(c.textContent);if(m){c.title=c.textContent;c.textContent=m[1]}li.appendChild(c);d.lastChild.appendChild(li)});return d}
+function side(src,ti){var s=document.createElement('aside');s.className='side';s.setAttribute('aria-label',ti);s.appendChild(part(src,ti));return s}
+M.insertBefore(side(T,'차례'),A);M.appendChild(side(D,'나오는 약'));
+var B=document.createElement('button'),S=document.createElement('dialog');B.className='rdbtn';B.type='button';B.textContent=T&&D?'차례·약':T?'차례':'약';S.className='sheet';S.setAttribute('aria-label',B.textContent);
+var ps=[[T,'차례'],[D,'나오는 약']].filter(function(x){return x[0]}).map(function(x){return [x[1],part(x[0],x[1])]});
+var h=document.createElement('div'),b=document.createElement('div');h.className='sh';b.className='sb';
+function tab(i){ps.forEach(function(p,k){p[1].hidden=k!==i;p[2].classList.toggle('on',k===i);p[2].setAttribute('aria-pressed',k===i)});b.scrollTop=0}
+ps.forEach(function(p,i){var t=document.createElement('button');t.type='button';t.textContent=p[0];t.onclick=function(){tab(i)};p[2]=t;h.appendChild(t);b.appendChild(p[1])});
+var x=document.createElement('button');x.type='button';x.className='sx';x.textContent='닫기';x.onclick=function(){S.close()};h.appendChild(x);S.appendChild(h);S.appendChild(b);document.body.appendChild(B);document.body.appendChild(S);tab(0);
+B.onclick=function(){S.showModal()};S.addEventListener('click',function(ev){if(ev.target===S||ev.target.closest('a'))S.close()});
+var H=[].slice.call(M.querySelectorAll('.md h2[id]')),cur=null,tick=0;
+function upd(){tick=0;var on=null;H.forEach(function(e){if(e.getBoundingClientRect().top<130)on=e.id});
+B.classList.toggle('show',(T||D).getBoundingClientRect().bottom<60);if(on===cur)return;cur=on;
+document.querySelectorAll('.side a,.sheet a').forEach(function(a){var y=a.getAttribute('href')==='#'+on;a.classList.toggle('on',y);if(y)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+var a=M.querySelector('.side a.on');if(a&&a.offsetParent){var w=a.closest('.side').firstChild,r=a.getBoundingClientRect(),q=w.getBoundingClientRect();if(r.top<q.top+40)w.scrollTop+=r.top-q.top-60;else if(r.bottom>q.bottom-20)w.scrollTop+=r.bottom-q.bottom+60}}
+addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(upd)},{passive:true});addEventListener('resize',upd);upd()})();
 """
 
 def url(path):  # 절대 주소(사이트맵·canonical용)
     return (C['site_url'].rstrip('/') + '/' + path) if C['site_url'] else path
 
 def page(path, title, desc, body, depth, img=None):
-    pre = '../'*depth
+    pre = '/' if path == '404.html' else '../'*depth
     ads = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(C["adsense_client"])}" crossorigin="anonymous"></script>' if C['adsense_client'] else ''
     canon = f'<link rel="canonical" href="{e(url(path))}">' if C['site_url'] else ''
     og = f'<meta property="og:image" content="{e(url(img))}">' if (img and C['site_url']) else ''
@@ -320,7 +345,7 @@ for i, n in enumerate(notes):
     sq = SEQS[ITA(n)]; k = sq.index(n); a = sq[k-1] if k > 0 else None; b = sq[k+1] if k+1 < len(sq) else None
     pn = '<div class="pn">' + (f'<a href="{a["slug"]}.html"><small>← 이전 공부노트 ({e(a["field"])})</small>{e(a["title"])}</a>' if a else '<span></span>') + (f'<a href="{b["slug"]}.html" style="text-align:right"><small>다음 공부노트 ({e(b["field"])}) →</small>{e(b["title"])}</a>' if b else '') + '</div>' + pn.replace('class="pn"','class="pn sub"')
     same = [x for x in notes if x is not n and ITA(x)==ITA(n) and x['field']==n['field']]
-    body = f"""<main class="n"><article>{''.join(tag(c)+' ' for c in n['cats'])}<h1>{e(n['title'])}</h1><div class="meta">{e(n['field'])}</div>
+    body = f"""<main class="n read"><article>{''.join(tag(c)+' ' for c in n['cats'])}<h1>{e(n['title'])}</h1><div class="meta">{e(n['field'])}</div>
 <div class="qjump">{qbtn}</div>{drugbox(n)}{toc}{ad()}<div class="md">{body_html}</div>{quiz}{ad()}{blogs}{pn}
 <section class="day"><h2>같은 분야 노트</h2><div class="grid">{''.join(card(x,pre) for x in same)}</div></section>
 <p class="note">공부하며 정리한 내용이에요. 의료 정보는 진료를 대신하지 않으니 실제 판단은 담당 의료진과 상의하세요.</p></article></main>"""
@@ -349,7 +374,7 @@ if DRUGS:
         rel = f'<section class="day"><h2>이 약이 나오는 노트</h2><div class="grid">{"".join(card(x, "../") for x in d["rel"])}</div></section>' if d['rel'] else ''
         sm = ('<div class="box dbox"><h2>같은 계열 약</h2>' + ''.join(f'<a class="chip" href="{x["slug"]}.html">{e(x["name"])}</a>' for x in same) + '</div>') if same else ''
         sub = ' · '.join(x for x in [d['en'], ('상품명 ' + ', '.join(d['brands'])) if d['brands'] else ''] if x)
-        body = f'''<main class="n"><article><a class="tag" href="index.html" style="background:#E4EAF7;color:#2B4C9B;text-decoration:none">{e(d['cls'])}{(' · ' + e(d['sub'])) if d['sub'] else ''}</a><h1>{e(d['name'])}</h1><div class="meta">{e(sub)}</div>
+        body = f'''<main class="n read"><article><a class="tag" href="index.html" style="background:#E4EAF7;color:#2B4C9B;text-decoration:none">{e(d['cls'])}{(' · ' + e(d['sub'])) if d['sub'] else ''}</a><h1>{e(d['name'])}</h1><div class="meta">{e(sub)}</div>
 {toc}{ad()}<div class="md">{body_html}</div>{ad()}{rel}{sm}<p class="pn"><a href="index.html"><small>←</small>약 사전 전체 보기</a></p>
 <p class="note">공부하며 정리한 내용이에요. 약을 시작·중단·변경할 때는 의사·약사와 상의하세요.</p></article></main>'''
         page(f'drug/{d["slug"]}.html', f"{d['name']}" + (f" ({d['brands'][0]})" if d['brands'] else ''), d['summary'] or f"{d['name']} 작용·용량·부작용·간호 포인트", body, 1)
@@ -380,7 +405,7 @@ page('privacy.html', '개인정보처리방침', '개인정보처리방침', """
 <h2>방문 통계</h2><p>방문자 수 확인을 위해 익명 통계 도구를 쓸 수 있으며, 개인을 식별하지 않아요.</p>
 <p>시행일: 2026년 12월 20일</p></article></main>""", 0)
 page('wrong.html', '오답노트', '퀴즈에서 틀린 문제를 주제별로 모아 다시 풀어요.', '<main class="n"><article><h1>오답노트</h1><p class="lead">퀴즈에서 틀린 문제가 자동으로 모여요. 주제를 골라 다시 풀고, 맞히면 노트에서 빠져요.</p><p class="meta">기록은 지금 쓰는 기기의 브라우저에만 저장돼요. 다른 기기와는 이어지지 않아요.</p><div id="wrongapp"></div></article></main>', 0)
-page('404.html', '페이지를 찾을 수 없어요', '404', '<main class="n"><article><h1>페이지를 찾을 수 없어요</h1><p><a href="index.html">첫 화면으로 가기</a></p></article></main>', 0)
+page('404.html', '페이지를 찾을 수 없어요', '404', '<main class="n"><article><h1>페이지를 찾을 수 없어요</h1><p><a href="/">첫 화면으로 가기</a></p></article></main>', 0)
 
 if C['site_url']:
     urls = ['index.html','quiz/index.html','about.html'] + [f'p/{n["slug"]}.html' for n in notes] + [f'quiz/{n["slug"]}.html' for n in med if n['quiz']]
