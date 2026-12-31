@@ -1,0 +1,18 @@
+{
+ "slug": "d7-imaging",
+ "day": 7,
+ "date": "2026-12-18",
+ "cat": "imaging",
+ "title": "disc herniation 뜻, protrusion extrusion 차이 MRI 판독",
+ "intro": "disc herniation은 디스크(추간판) 일부가 정상 경계 밖으로 튀어나온 상태, 흔히 말하는 허리디스크를 뜻해요. 판독지에서는 튀어나온 모양에 따라 protrusion(돌출), extrusion(탈출), sequestration(분리)으로 나누고, 넓게 퍼진 bulging(팽륜)은 herniation과 따로 구분해요. 여기에 어느 높이, 어느 위치(central, foraminal 등)인지와 신경근을 누르는지까지 함께 읽어야 의미가 있어요.",
+ "outline": [
+  "disc herniation은 판독지에 어떻게 쓰이나요?",
+  "bulging, protrusion, extrusion은 어떻게 다른가요?",
+  "central, subarticular, foraminal은 무슨 뜻인가요?",
+  "MRI에 디스크가 보이면 모두 문제인가요?",
+  "자주 묻는 질문"
+ ],
+ "table": null,
+ "thumb": "img/d7-imaging.png",
+ "blog_url": ""
+}

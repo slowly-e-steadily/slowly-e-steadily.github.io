@@ -1,0 +1,20 @@
+{
+ "slug": "d3-imaging",
+ "day": 3,
+ "date": "2026-12-14",
+ "cat": "imaging",
+ "title": "Kerley B line 뜻, 흉부 X-ray 폐부종·흉막삼출 소견",
+ "intro": "흉부 X-ray 판독지에 Kerley B line(커얼리 B선)이 적혀 있다면, 폐 아래쪽 가장자리에 흉막과 직각으로 1~2cm 길이의 가는 가로줄이 보인다는 뜻이에요. 폐의 작은 방들 사이 벽에 물이 차서 두꺼워진 것으로, 심부전으로 생긴 간질성 폐부종에서 가장 흔히 봐요. 같은 판독지에 함께 나오는 흉막삼출(pleural effusion)은 폐를 싸는 막 사이에 물이 고인 것이에요.",
+ "outline": [
+  "Kerley B line은 정확히 무엇인가요?",
+  "Kerley A, B, C line은 어떻게 다른가요?",
+  "실제 X-ray에서는 어떻게 보이나요?",
+  "Kerley B line이 보이면 무슨 병인가요?",
+  "흉막삼출은 X-ray에서 어떻게 보이나요?",
+  "판독문 예시",
+  "자주 묻는 질문"
+ ],
+ "table": null,
+ "thumb": "img/d3-imaging.png",
+ "blog_url": ""
+}

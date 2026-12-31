@@ -1,0 +1,45 @@
+name: build-and-deploy
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 22 * * *"   # 매일 07:00 KST: 블로그 RSS로 글 주소 연결
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 블로그 글 주소 연결 (RSS)
+        run: python tools/sync_blog.py || echo "RSS 연결 건너뜀"
+      - name: 바뀐 주소 저장
+        run: |
+          if [ -n "$(git status --porcelain content)" ]; then
+            git config user.name "site-bot"; git config user.email "site-bot@users.noreply.github.com"
+            git add content && git commit -m "블로그 주소 자동 연결" && git push
+          fi
+      - name: 사이트 만들기
+        run: python tools/build.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

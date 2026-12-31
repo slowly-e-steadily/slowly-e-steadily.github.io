@@ -1,0 +1,44 @@
+{
+ "slug": "d15-imaging",
+ "day": 15,
+ "date": "2026-12-26",
+ "cat": "imaging",
+ "title": "pulmonary nodule, spiculation 뜻, 폐결절 CT 판독문 읽기",
+ "intro": "pulmonary nodule은 폐에 보이는 3cm 이하의 둥근 점, 곧 폐결절이라는 뜻이에요. spiculation은 결절 가장자리가 가시처럼 뻗은 모양이라 암을 의심하는 단서로 봐요. 하지만 결핵 흔적도 비슷하게 보일 수 있어서 크기와 변화를 함께 보고, 필요하면 조직검사로 확인해요.",
+ "outline": [
+  "pulmonary nodule, 단어를 쪼개면?",
+  "solid, ground-glass는 무슨 뜻인가요?",
+  "어떤 모양이면 안심하고, 어떤 모양이면 조심하나요?",
+  "실제 CT에서 spiculation은 어떻게 보이나요?",
+  "Lung-RADS 3, 4A는 무슨 뜻인가요?",
+  "판독문 한 줄 읽어 보기",
+  "무슨 과로 가고, 비용은 어떻게 되나요?",
+  "가상 환자 사례로 흐름 보기",
+  "헷갈렸던 점, 이렇게 외웠어요",
+  "자주 묻는 질문"
+ ],
+ "table": [
+  [
+   "영어",
+   "뜻",
+   "메모"
+  ],
+  [
+   "solid",
+   "고형, 단단한 점",
+   "가장 흔해요"
+  ],
+  [
+   "pure ground-glass (GGN)",
+   "뿌연 유리처럼 비치는 점",
+   "염증이거나 천천히 자라는 암"
+  ],
+  [
+   "part-solid",
+   "뿌연 점 속에 단단한 부분",
+   "셋 중 암 위험이 가장 높은 편"
+  ]
+ ],
+ "thumb": "img/d15-imaging.png",
+ "blog_url": ""
+}

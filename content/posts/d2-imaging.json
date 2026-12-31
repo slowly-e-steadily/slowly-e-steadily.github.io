@@ -1,0 +1,21 @@
+{
+ "slug": "d2-imaging",
+ "day": 2,
+ "date": "2026-12-13",
+ "cat": "imaging",
+ "title": "filling defect 뜻, CT 폐동맥조영 충만결손 정리",
+ "intro": "CT 판독지에 filling defect라고 적혀 있다면, 조영제로 하얗게 채워져야 할 관 안에 조영제가 들어가지 못한 어두운 빈자리가 있다는 뜻이에요. 우리말로는 '충만결손' 또는 '조영결손'이라고 해요. CT 폐동맥조영(CTPA)에서 폐동맥 안에 filling defect가 보이면 혈전, 즉 폐색전증의 직접적인 소견이에요.",
+ "outline": [
+  "filling defect(충만결손)는 정확히 무슨 뜻인가요?",
+  "CT 폐동맥조영(CTPA)은 어떤 검사인가요?",
+  "급성 혈전과 만성 혈전은 어떻게 다르게 보이나요?",
+  "실제 CT에서는 어떻게 보이나요?",
+  "판독지에 같이 적히는 우심실 부담은 뭔가요?",
+  "filling defect인데 혈전이 아닐 수도 있나요?",
+  "판독문 예시",
+  "자주 묻는 질문"
+ ],
+ "table": null,
+ "thumb": "img/d2-imaging.png",
+ "blog_url": ""
+}

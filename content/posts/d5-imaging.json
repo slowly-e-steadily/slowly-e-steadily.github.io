@@ -1,0 +1,18 @@
+{
+ "slug": "d5-imaging",
+ "day": 5,
+ "date": "2026-12-16",
+ "cat": "imaging",
+ "title": "ground-glass opacity 뜻, 간유리음영 CT 판독 정리",
+ "intro": "ground-glass opacity(GGO, 간유리음영)는 CT에서 폐가 뿌옇게 하얘졌지만 그 안의 혈관과 기관지 벽이 여전히 보이는 소견이에요. 폐포가 일부만 물·염증으로 차거나 폐포 벽이 두꺼워질 때 생기고, 바이러스 폐렴·폐부종·출혈·간질성 폐질환·초기 폐선암까지 원인이 다양해요. 혈관이 가려질 만큼 하얗게 차면 consolidation(경화)이라고 불러요.",
+ "outline": [
+  "ground-glass opacity는 왜 '간유리'일까?",
+  "간유리음영은 어떤 병에서 보일까?",
+  "독감 폐렴 CT에서는 어떻게 보일까?",
+  "검진 CT의 간유리결절은 어떻게 추적할까?",
+  "판독지 문장은 어떻게 읽을까?"
+ ],
+ "table": null,
+ "thumb": "img/d5-imaging.png",
+ "blog_url": ""
+}
