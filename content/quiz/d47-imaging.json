@@ -1,0 +1,50 @@
+[
+ {
+  "q": "가슴 통증 환자의 CT 판독문에 'Intimal flap in the ascending aorta extending to the descending aorta, with true and false lumens.'라고 적혀 있어요. 알맞은 해석과 대처는?",
+  "o": [
+   "상행대동맥이 들어간 스탠퍼드 A형 대동맥박리로 응급 수술 대상이라 바로 알린다",
+   "B형이라 약으로만 본다",
+   "벽에 붙은 피떡만 있다",
+   "정상 대동맥이다"
+  ],
+  "a": 0,
+  "e": "intimal flap은 찢어져 떠 있는 속막으로 박리예요. 상행대동맥이 들어가면 A형이고 응급 수술이에요. 그냥 두면 처음 이틀 동안 한 시간마다 1~2%씩 사망이 늘어요. A는 Ascending이라 수술로 외워요.",
+  "w": [
+   "",
+   "상행대동맥이 들어가 A형이에요.",
+   "mural thrombus가 아니에요.",
+   "이상 소견이에요."
+  ],
+  "g": [
+   {
+    "t": "intimal flap",
+    "d": "박리로 찢어져 혈관 안에 떠 있는 속막",
+    "after": false
+   }
+  ]
+ },
+ {
+  "q": "복부대동맥류 환자의 CT 판독문에 'Infrarenal fusiform aneurysm, maximal diameter 5.1 cm, with mural thrombus. No periaortic stranding or retroperitoneal hematoma.'라고 적혀 있어요. 알맞은 해석은?",
+  "o": [
+   "콩팥동맥 아래 고르게 늘어난 5.1cm 대동맥류에 벽 피떡이 있고, 파열 소견은 없다",
+   "대동맥이 터져 배 뒤쪽에 피가 고였다",
+   "주머니처럼 한쪽만 늘어났다",
+   "박리가 있다"
+  ],
+  "a": 0,
+  "e": "infrarenal은 콩팥동맥 아래, fusiform은 고르게 늘어난 모양, mural thrombus는 벽에 붙은 피떡이에요. periaortic stranding이나 retroperitoneal hematoma는 파열 의심 소견인데 없어요.",
+  "w": [
+   "",
+   "No hematoma예요.",
+   "saccular가 아니에요.",
+   "intimal flap이 없어요."
+  ],
+  "g": [
+   {
+    "t": "mural thrombus",
+    "d": "혈관 벽에 붙은 피떡",
+    "after": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "slug": "d47-imaging",
+ "day": 47,
+ "date": "2027-01-27",
+ "cat": "imaging",
+ "title": "aortic aneurysm 뜻, 대동맥 CT 판독지 읽는 법",
+ "intro": "aortic aneurysm은 대동맥이 풍선처럼 늘어난 대동맥류라는 뜻이에요. 판독지에서는 가장 넓은 지름(maximal diameter)이 몇 cm인지부터 보면 돼요. intimal flap, rupture, extravasation이라는 말이 있으면 찢어지거나 터진 것일 수 있어 바로 응급실에 가야 해요.",
+ "outline": [
+  "CT에서는 어떻게 보이나요?",
+  "판독지 한 문장을 읽어 볼까요?",
+  "비슷한 말은 어떻게 다른가요?",
+  "모양을 뜻하는 말도 있어요",
+  "초음파와 CT 크기가 달라요",
+  "무슨 과에 가고, 비용은 어떤가요?",
+  "가상 환자 사례로 흐름 보기",
+  "헷갈렸던 점, 이렇게 외웠어요",
+  "자주 묻는 질문"
+ ],
+ "table": [
+  [
+   "용어",
+   "뜻",
+   "얼마나 급한가"
+  ],
+  [
+   "ectasia",
+   "조금 늘어남",
+   "지켜보기"
+  ],
+  [
+   "aneurysm",
+   "많이 늘어남",
+   "크기에 따라"
+  ],
+  [
+   "mural thrombus",
+   "벽에 붙은 피떡",
+   "흔함, 상의"
+  ],
+  [
+   "endoleak",
+   "스텐트 밖으로 샘",
+   "시술한 병원에 확인"
+  ],
+  [
+   "intimal flap",
+   "찢어진 속막",
+   "박리, 응급"
+  ],
+  [
+   "rupture, extravasation",
+   "터짐, 조영제가 샘",
+   "응급"
+  ]
+ ],
+ "thumb": "img/d47-imaging.png",
+ "blog_url": ""
+}
